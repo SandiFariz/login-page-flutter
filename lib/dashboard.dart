@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+
+class DashboardPage extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text("Dashboard"),
+        backgroundColor: Color.fromRGBO(143, 148, 251, 1),
+      ),
+      body: Center(
+        child: Text(
+          "Selamat datang di Dashboard!",
+          style: TextStyle(fontSize: 24),
+        ),
+      ),
+    );
+  }
+}
